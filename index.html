@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261216-gym-layout" />
   <script>document.documentElement.classList.remove("no-js")</script>
 
   <!-- Structured data for local SEO -->
@@ -218,15 +218,10 @@
         </article>
 
         <!-- Product 2: Gym Manager -->
-        <article class="product product--reverse reveal" aria-labelledby="p-gym">
-          <div class="product__media">
-            <div class="reel reel--red">
-              <video class="reel__video" src="assets/gym/promo.mp4?v=20261216" poster="assets/gym/promo-poster.webp?v=20261216" autoplay muted loop playsinline preload="metadata" aria-label="Gym Manager demo reel"></video>
-            </div>
-            <button class="sound-toggle" type="button" aria-pressed="false" aria-label="Toggle Gym Manager demo sound">Unmute</button>
-          </div>
-          <div class="product__body">
-            <div class="product__title">
+        <article class="product product--reverse product--gym reveal" aria-labelledby="p-gym">
+          <header class="gym-product__header">
+            <div>
+              <div class="product__title">
               <img src="assets/gym/icon.webp" alt="" width="52" height="52" />
               <div>
                 <h3 id="p-gym">Gym Manager</h3>
@@ -234,19 +229,36 @@
               </div>
             </div>
             <p class="product__lead">Run your front desk and coaching from one workspace. Manage members, plans, fees and follow-ups on Android or the web, using the same gym account.</p>
+            </div>
+            <div class="product__cta">
+              <a class="btn btn--primary" href="https://wa.me/918179408491?text=Hi%20FikarLabs%2C%20I%27d%20like%20a%20demo%20of%20the%20Gym%20Manager%20app." target="_blank" rel="noopener">Request a demo</a>
+              <a class="btn btn--ghost" href="https://gymmanager.runasp.net/" target="_blank" rel="noopener">Open web app</a>
+            </div>
+          </header>
+          <div class="product__media gym-product__media">
+            <div class="reel reel--red">
+              <video class="reel__video" src="assets/gym/promo.mp4?v=20261216" poster="assets/gym/promo-poster.webp?v=20261216" autoplay muted loop playsinline preload="metadata" aria-label="Gym Manager demo reel"></video>
+            </div>
+            <button class="sound-toggle" type="button" aria-pressed="false" aria-label="Toggle Gym Manager demo sound">Unmute</button>
+          </div>
+          <section class="gym-product__details" aria-labelledby="gym-features">
+            <h4 id="gym-features">What Gym Manager does</h4>
             <ul class="product__features">
-              <li><strong>Dashboard and dues:</strong> See active members, renewals due within seven days, overdue fees and pending welcome follow-ups.</li>
-              <li><strong>Member records:</strong> Assign admission numbers, add photos, search and filter members, and see payment and membership history. Deactivate or reactivate memberships when needed.</li>
-              <li><strong>Excel and CSV import:</strong> Download a template, preview rows and bring in your existing member list in bulk.</li>
-              <li><strong>Membership plans:</strong> Offer monthly, quarterly, half-yearly, annual or custom plans, including date-limited options.</li>
-              <li><strong>Fees and renewals:</strong> Record Cash or UPI, apply advance credit, track dues and expiry dates, and preview renewals before saving. Set a custom renewal period when needed.</li>
-              <li><strong>Receipts and WhatsApp:</strong> Preview and share branded PDF receipts, and open editable welcome and renewal messages in WhatsApp. Review them before sending.</li>
-              <li><strong>Payments dashboard:</strong> Review collections, cash and UPI totals, and payment history where enabled. Authorized staff can archive or restore payment entries.</li>
-              <li><strong>Personal training:</strong> Where enabled, build an exercise library with demo media, create workouts and diet plans, assign them with reminders, and give members their own Android login to view their plan.</li>
-              <li><strong>Branding and gym settings:</strong> Set your gym name, logo, theme colour and contact information.</li>
-              <li><strong>Multi-gym and team access:</strong> Switch between gyms, give owners, managers and staff role-based access, and sign in with Google or email. New users get a guided Android tour.</li>
-              <li><strong>Gym application reviews:</strong> A separate workspace lets platform owners review and decide applications where approvals are enabled.</li>
+              <li><strong>Dashboard and dues</strong> See active members, renewals due within seven days, overdue fees and pending welcome follow-ups.</li>
+              <li><strong>Member records</strong> Assign admission numbers, add photos, search and filter members, and see payment and membership history. Deactivate or reactivate memberships when needed.</li>
+              <li><strong>Excel and CSV import</strong> Download a template, preview rows and bring in your existing member list in bulk.</li>
+              <li><strong>Membership plans</strong> Offer monthly, quarterly, half-yearly, annual or custom plans, including date-limited options.</li>
+              <li><strong>Fees and renewals</strong> Record Cash or UPI, apply advance credit, track dues and expiry dates, and preview renewals before saving. Set a custom renewal period when needed.</li>
+              <li><strong>Receipts and WhatsApp</strong> Preview and share branded PDF receipts, and open editable welcome and renewal messages in WhatsApp. Review them before sending.</li>
+              <li><strong>Payments dashboard</strong> Review collections, cash and UPI totals, and payment history where enabled. Authorized staff can archive or restore payment entries.</li>
+              <li><strong>Personal training</strong> Where enabled, build an exercise library with demo media, create workouts and diet plans, assign them with reminders, and give members their own Android login to view their plan.</li>
+              <li><strong>Branding and gym settings</strong> Set your gym name, logo, theme colour and contact information.</li>
+              <li><strong>Multi-gym and team access</strong> Switch between gyms, give owners, managers and staff role-based access, and sign in with Google or email. New users get a guided Android tour.</li>
+              <li><strong>Gym application reviews</strong> A separate workspace lets platform owners review and decide applications where approvals are enabled.</li>
             </ul>
+          </section>
+          <section class="gym-product__screens" aria-labelledby="gym-screens">
+            <h4 id="gym-screens">Explore the app screens</h4>
             <div class="gallery" data-gallery="gym">
               <button type="button" class="gallery__item" data-src="assets/gym/home.webp" data-caption="Home at a glance"><img src="assets/gym/home.webp" alt="Gym Manager home screen" loading="lazy" width="540" height="1205" /></button>
               <button type="button" class="gallery__item" data-src="assets/gym/members.webp" data-caption="Members"><img src="assets/gym/members.webp" alt="Gym Manager members list" loading="lazy" width="540" height="1205" /></button>
@@ -255,11 +267,7 @@
               <button type="button" class="gallery__item" data-src="assets/gym/plans.webp" data-caption="Plans"><img src="assets/gym/plans.webp" alt="Gym Manager plans screen" loading="lazy" width="540" height="1205" /></button>
               <button type="button" class="gallery__item" data-src="assets/gym/branding.webp" data-caption="Branding"><img src="assets/gym/branding.webp" alt="Gym Manager branding settings" loading="lazy" width="540" height="1205" /></button>
             </div>
-            <div class="product__cta">
-              <a class="btn btn--primary" href="https://wa.me/918179408491?text=Hi%20FikarLabs%2C%20I%27d%20like%20a%20demo%20of%20the%20Gym%20Manager%20app." target="_blank" rel="noopener">Request a demo</a>
-              <a class="btn btn--ghost" href="https://gymmanager.runasp.net/" target="_blank" rel="noopener">Open web app</a>
-            </div>
-          </div>
+          </section>
         </article>
       </div>
     </section>
