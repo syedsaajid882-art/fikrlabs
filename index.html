@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261216-gym-layout" />
+  <link rel="stylesheet" href="styles.css?v=20261216-pos-showcase" />
   <script>document.documentElement.classList.remove("no-js")</script>
 
   <!-- Structured data for local SEO -->
@@ -171,7 +171,7 @@
         <div class="section__head reveal">
           <p class="eyebrow">Our products</p>
           <h2>Apps we’ve built and run</h2>
-          <p>Our own products, built in-house by FikarLabs. Screens below are from the real apps, shown with demo data.</p>
+          <p>Our own products, built in-house by FikarLabs. Explore app screenshots and product previews with sample data.</p>
         </div>
 
         <!-- Product 1: Institute -->
@@ -267,6 +267,82 @@
               <button type="button" class="gallery__item" data-src="assets/gym/plans.webp" data-caption="Plans"><img src="assets/gym/plans.webp" alt="Gym Manager plans screen" loading="lazy" width="540" height="1205" /></button>
               <button type="button" class="gallery__item" data-src="assets/gym/branding.webp" data-caption="Branding"><img src="assets/gym/branding.webp" alt="Gym Manager branding settings" loading="lazy" width="540" height="1205" /></button>
             </div>
+          </section>
+        </article>
+
+        <!-- Product 3: FikarLabs POS -->
+        <article class="product product--pos reveal" aria-labelledby="p-pos">
+          <header class="pos-showcase__header">
+            <div>
+              <div class="product__title">
+                <span class="pos-showcase__mark" aria-hidden="true">FP</span>
+                <div>
+                  <h3 id="p-pos">FikarLabs POS</h3>
+                  <p class="product__meta">Windows desktop · Retail billing and inventory</p>
+                </div>
+              </div>
+              <p class="product__lead">Scan a barcode, bill in rupees, and print a receipt. Track every size and colour in stock, handle exchanges, and see what you owe suppliers without leaving the POS.</p>
+            </div>
+            <div class="product__cta">
+              <a class="btn btn--primary" href="https://wa.me/918179408491?text=Hi%20FikarLabs%2C%20I%27d%20like%20a%20demo%20of%20FikarLabs%20POS." target="_blank" rel="noopener">Request a POS demo</a>
+              <a class="btn btn--ghost" href="#contact">Ask about setup</a>
+            </div>
+          </header>
+
+          <fieldset class="pos-preview">
+            <legend>Try the product preview</legend>
+            <p class="pos-preview__hint">Illustrative screens with fictional data. No real transaction is created.</p>
+            <input class="pos-preview__radio" type="radio" name="pos-preview" id="pos-demo-bill" aria-controls="pos-bill-panel" checked />
+            <input class="pos-preview__radio" type="radio" name="pos-preview" id="pos-demo-stock" aria-controls="pos-stock-panel" />
+            <input class="pos-preview__radio" type="radio" name="pos-preview" id="pos-demo-ledger" aria-controls="pos-ledger-panel" />
+            <div class="pos-preview__choices">
+              <label for="pos-demo-bill">New bill</label>
+              <label for="pos-demo-stock">Stock Point</label>
+              <label for="pos-demo-ledger">Supplier ledger</label>
+            </div>
+            <div class="pos-preview__window">
+              <div class="pos-preview__chrome"><span aria-hidden="true">•••</span><span>FikarLabs POS / Preview</span><span class="pos-preview__badge">DEMO</span></div>
+              <section class="pos-preview__panel pos-preview__panel--bill" id="pos-bill-panel" aria-labelledby="pos-bill-title">
+                <div class="pos-preview__panel-head"><h4 id="pos-bill-title">New bill</h4><span>Bill #1048</span></div>
+                <div class="pos-preview__search">Scan a barcode or search by product name</div>
+                <div class="pos-preview__billing">
+                  <div class="pos-preview__rows" aria-label="Sample bill items">
+                    <div><span><strong>Everyday cotton tee</strong><small>M · Navy · Qty 1</small></span><strong>₹599</strong></div>
+                    <div><span><strong>Classic crew socks</strong><small>One size · Black · Qty 2</small></span><strong>₹398</strong></div>
+                  </div>
+                  <div class="pos-preview__total"><span>3 items · UPI</span><strong>₹997</strong><span class="pos-preview__receipt">Save &amp; Print</span></div>
+                </div>
+              </section>
+              <section class="pos-preview__panel pos-preview__panel--stock" id="pos-stock-panel" aria-labelledby="pos-stock-title">
+                <div class="pos-preview__panel-head"><h4 id="pos-stock-title">Stock Point</h4><span>Tile view</span></div>
+                <div class="pos-preview__search">Find a product, colour, size or barcode</div>
+                <div class="pos-preview__stock">
+                  <div><strong>Everyday cotton tee</strong><small>M · Navy</small><b>24</b><span>In stock</span></div>
+                  <div><strong>Classic crew socks</strong><small>One size · Black</small><b>8</b><span>In stock</span></div>
+                  <div><strong>Linen shirt</strong><small>L · Sand</small><b>2</b><span>Low stock</span></div>
+                </div>
+              </section>
+              <section class="pos-preview__panel pos-preview__panel--ledger" id="pos-ledger-panel" aria-labelledby="pos-ledger-title">
+                <div class="pos-preview__panel-head"><h4 id="pos-ledger-title">Supplier ledger</h4><span>Harbor Wholesale</span></div>
+                <div class="pos-preview__summary"><span>Outstanding balance</span><strong>₹4,000</strong></div>
+                <div class="pos-preview__rows" aria-label="Sample supplier transactions">
+                  <div><span><strong>Purchase invoice</strong><small>Stock received</small></span><strong>₹10,000</strong></div>
+                  <div><span><strong>Payment recorded</strong><small>Applied to supplier balance</small></span><strong>−₹6,000</strong></div>
+                </div>
+              </section>
+            </div>
+          </fieldset>
+
+          <section class="pos-showcase__features" aria-labelledby="pos-features">
+            <h4 id="pos-features">What you can do with FikarLabs POS</h4>
+            <dl>
+              <div><dt>Barcode checkout</dt><dd>Find products by scan or name, track sizes and colours, apply discounts, and record Cash, UPI or split payments.</dd></div>
+              <div><dt>Receipts, returns and exchanges</dt><dd>Print or reprint thermal receipts. Scan a receipt barcode to find the original sale and process a return or replacement.</dd></div>
+              <div><dt>Stock and purchases</dt><dd>Receive stock by product variant, spot low stock in tile or list view, and see purchase and supplier payment history.</dd></div>
+              <div><dt>Sales and stock reports</dt><dd>Review sales history, payment totals and stock value. Filter and export sales reports, or look up past purchases by customer mobile number.</dd></div>
+              <div><dt>Offline billing and multiple counters</dt><dd>Bill without internet on a Windows PC. On a shop network, multiple Windows counters can share one PostgreSQL database.</dd></div>
+              <div><dt>Shop setup and backups</dt><dd>Set store branding and staff access, configure receipt printing, and run manual or scheduled local database backups.</dd></div>
+            </dl>
           </section>
         </article>
       </div>
