@@ -36,10 +36,11 @@
     items.forEach(function (el) { el.classList.add('visible'); });
   }
 
-  // Contact form -> FormSubmit (sends to our inbox, no mail app needed)
-  var CONTACT_EMAIL = 'ahmadshamir77@gmail.com';
-  var FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + CONTACT_EMAIL;
+  // Keep the AJAX and native form destinations in sync.
   var form = document.getElementById('contact-form');
+  var destination = new URL(form.action);
+  var FORM_ENDPOINT = destination.origin + '/ajax' + destination.pathname;
+  form.noValidate = true;
   var status = form.querySelector('.form__status');
   var btn = form.querySelector('button[type="submit"]');
   var label = btn.querySelector('.btn__label');
@@ -66,6 +67,7 @@
       service: d.service.value,
       message: d.message.value.trim(),
       _subject: 'New enquiry from fikarlabs.in',
+      _cc: d._cc.value,
       _template: 'table',
       _captcha: 'false',
       _replyto: d.email.value.trim(),
@@ -85,7 +87,7 @@
       form.reset();
       setStatus('Thank you! Your message has been sent. We’ll get back to you soon.', 'success');
     }).catch(function () {
-      setStatus('Sorry, your message could not be sent. Please try again, or email us at <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a>.', 'error');
+      setStatus('Sorry, your message could not be sent. Please try again or email Saajid and Sameer directly using the links in Contact.', 'error');
     }).then(function () {
       btn.disabled = false; btn.classList.remove('is-loading'); label.textContent = 'Send message';
     });
